@@ -32,8 +32,6 @@ Développée en **JavaScript pur (Vanilla ES6+)** sans framework lourd, l'applic
 
 ## 📸 Aperçu de l'interface
 
-> 💡 *Placez vos captures d'écran (`dashboard.png`, `workout.png`, `nutrition.png`) dans le dossier `screenshots/` pour les afficher automatiquement ici.*
-
 | Tableau de bord | Planificateur d'entraînement | Suivi Nutrition & Macros |
 | :---: | :---: | :---: |
 | <img src="./screenshots/dashboard.png" width="260" alt="Dashboard" /> | <img src="./screenshots/workout.png" width="260" alt="Workout Planner" /> | <img src="./screenshots/nutrition.png" width="260" alt="Nutrition Tracker" /> |
@@ -83,18 +81,7 @@ Aucune étape de compilation (build) n'est requise.
    cd Fit-Forge
    ```
 
-2. **Démarrer un serveur local** *(indispensable pour l'enregistrement du Service Worker)* :
-   - **VS Code :** Clic droit sur `index.html` → *Open with Live Server*.
-   - **Node.js :**
-     ```bash
-     npx serve .
-     ```
-   - **Python :**
-     ```bash
-     python3 -m http.server 8000
-     ```
-
-3. **Installer en tant que PWA :**
+2. **Installer en tant que PWA :**
    - **Mobile (iOS / Android) :** Ouvrir dans Safari ou Chrome → *« Ajouter à l'écran d'accueil »*.
    - **Desktop (Chrome / Edge) :** Cliquer sur l'icône d'installation dans la barre d'adresse.
 
